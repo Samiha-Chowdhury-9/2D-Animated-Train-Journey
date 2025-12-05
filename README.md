@@ -2,15 +2,6 @@
 
 A 2D computer graphics project built with **C++** and **OpenGL (GLUT)**. This application simulates a train journey across four distinct, animated environments, demonstrating various computer graphics techniques including hierarchical modeling, particle systems, and stencil buffer reflections.
 
-##  Table of Contents
-
-  - [About the Project](https://www.google.com/search?q=%23about-the-project)
-  - [Scenes Overview](https://www.google.com/search?q=%23scenes-overview)
-  - [Key Features](https://www.google.com/search?q=%23key-features)
-  - [Controls & Interaction](https://www.google.com/search?q=%23controls--interaction)
-  - [Installation & Setup](https://www.google.com/search?q=%23installation--setup)
-  - [Screenshots](https://www.google.com/search?q=%23screenshots)
-
 ##  About the Project
 
 This project renders a continuous narrative of a train traveling from a station, through the countryside, visiting a national landmark, and ending at a coastal region. It uses purely geometric primitives (points, lines, polygons) for rendering, avoiding external texture assets to demonstrate raw OpenGL drawing capabilities.

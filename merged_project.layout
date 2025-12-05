@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Debug" />
+	<File name="main.cpp" open="1" top="1" tabpos="1" split="0" active="1" splitpos="0" zoom_1="2" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="192465" topLine="2752" />
+		</Cursor>
+		<Folding>
+			<Collapse line="137" />
+			<Collapse line="154" />
+			<Collapse line="167" />
+			<Collapse line="216" />
+			<Collapse line="234" />
+			<Collapse line="274" />
+			<Collapse line="293" />
+			<Collapse line="322" />
+			<Collapse line="356" />
+			<Collapse line="382" />
+			<Collapse line="430" />
+			<Collapse line="451" />
+			<Collapse line="470" />
+			<Collapse line="529" />
+			<Collapse line="560" />
+			<Collapse line="606" />
+			<Collapse line="651" />
+			<Collapse line="682" />
+			<Collapse line="731" />
+			<Collapse line="760" />
+			<Collapse line="814" />
+			<Collapse line="830" />
+			<Collapse line="849" />
+			<Collapse line="892" />
+			<Collapse line="936" />
+			<Collapse line="990" />
+			<Collapse line="1092" />
+			<Collapse line="1258" />
+			<Collapse line="1387" />
+			<Collapse line="1441" />
+			<Collapse line="1482" />
+			<Collapse line="1529" />
+			<Collapse line="1577" />
+			<Collapse line="1634" />
+			<Collapse line="1737" />
+			<Collapse line="1911" />
+			<Collapse line="2052" />
+			<Collapse line="2101" />
+			<Collapse line="2110" />
+			<Collapse line="2132" />
+			<Collapse line="2144" />
+			<Collapse line="2162" />
+			<Collapse line="2169" />
+			<Collapse line="2457" />
+			<Collapse line="2536" />
+			<Collapse line="3006" />
+			<Collapse line="3019" />
+			<Collapse line="3107" />
+			<Collapse line="3163" />
+			<Collapse line="3208" />
+			<Collapse line="3258" />
+			<Collapse line="3397" />
+			<Collapse line="3557" />
+			<Collapse line="3584" />
+			<Collapse line="3643" />
+			<Collapse line="3654" />
+			<Collapse line="3674" />
+			<Collapse line="3685" />
+			<Collapse line="3717" />
+			<Collapse line="3752" />
+			<Collapse line="3768" />
+			<Collapse line="3788" />
+			<Collapse line="3834" />
+			<Collapse line="3847" />
+			<Collapse line="3915" />
+			<Collapse line="3991" />
+		</Folding>
+	</File>
+</CodeBlocks_layout_file>
